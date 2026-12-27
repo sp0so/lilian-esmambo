@@ -13,22 +13,18 @@
     "isolatedModules": true,
     "jsx": "react-jsx",
     "incremental": true,
-    "plugins": [
-      {
-        "name": "next"
-      }
-    ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./frontend/*"],
+      "@backend": ["./backend/index.ts"],
+      "@backend/*": ["./backend/*"],
+      "@database/*": ["./database/*"]
     }
   },
   "include": [
-    "next-env.d.ts",
-    "**/*.ts",
-    "**/*.tsx",
-    ".next/types/**/*.ts",
-    ".next/dev/types/**/*.ts",
-    "**/*.mts"
+    "frontend/**/*.ts",
+    "frontend/**/*.tsx",
+    "backend/**/*.ts",
+    "database/**/*.ts"
   ],
-  "exclude": ["node_modules"]
+  "exclude": ["node_modules", "frontend/.next", ".next"]
 }
