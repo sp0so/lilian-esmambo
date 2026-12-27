@@ -9,9 +9,17 @@ const eslintConfig = defineConfig([
   globalIgnores([
     // Default ignores of eslint-config-next:
     ".next/**",
+    "frontend/.next/**",
     "out/**",
+    "frontend/out/**",
     "build/**",
     "next-env.d.ts",
+    "frontend/next-env.d.ts",
+    // Local AI agent folders:
+    ".agent/**",
+    ".agents/**",
+    ".aider-desk/**",
+    ".impeccable/**",
   ]),
 ]);
 

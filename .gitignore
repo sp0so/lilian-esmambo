@@ -12,19 +12,33 @@
 
 # testing
 /coverage
+/a11y-reports
 
 # next.js
-/.next/
-/out/
+.next/
+frontend/.next/
+out/
+frontend/out/
 
 # production
-/build
+build/
 
-# misc
+# misc & OS
 .DS_Store
+Thumbs.db
+desktop.ini
 *.pem
+*.tmp
+*.bak
 
-# debug
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# debug & logs
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
@@ -32,6 +46,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
 
 # vercel
 .vercel
@@ -39,3 +54,28 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# AI agent folders & tools
+/.agent/
+/.agents/
+/.aider-desk/
+/.impeccable/
+/.taste-skill/
+/.claude/
+/.codex/
+/.cursor/
+/.windsurf/
+/.gemini/
+skills-lock.json
+
+# Agent instructions & project planning/spec docs
+AGENTS.md
+CLAUDE.md
+CONSTRAINTS.md
+PRODUCT.md
+DESIGN.md
+SRS.md
+PRD*.md
+SPEC*.md
+/tasks/
+/spec/
